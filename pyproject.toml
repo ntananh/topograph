@@ -1,13 +1,17 @@
 [project]
 name = "topograph"
 version = "0.1.0"
-description = "Add your description here"
-requires-python = ">=3.13"
+description = "Local semantic search and Q&A over an Obsidian vault."
+requires-python = ">=3.11"
 dependencies = [
-    "bm25s>=0.3.8",
-    "gradio>=6.14.0",
-    "numpy>=2.4.4",
-    "ollama>=0.6.2",
-    "scikit-learn>=1.8.0",
-    "sentence-transformers>=5.4.1",
+    "sentence-transformers>=3.0",
+    "bm25s>=0.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "ollama>=0.3",
+    "gradio>=4.0",
+    "matplotlib>=3.8",
 ]
+
+[tool.uv]
+package = false

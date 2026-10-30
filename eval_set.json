@@ -1,0 +1,114 @@
+[
+  {
+    "query": "How does Vy handle the dual-process reasoning between System 1 fast matching and System 2 deliberate reasoning?",
+    "relevant_note_ids": ["10-projects/unfinitas/vy/design/adr/ADR-4 System 1 Matching Mechanism"]
+  },
+  {
+    "query": "What storage backend was chosen for Vy's graph data and why?",
+    "relevant_note_ids": ["10-projects/unfinitas/vy/design/adr/ADR-1 Graph Storage Backend"]
+  },
+  {
+    "query": "What problem does the execution policy layer solve in the NuuOps mission system?",
+    "relevant_note_ids": ["10-projects/tamk/nuusku/design/execution-policy-layer"]
+  },
+  {
+    "query": "What Redis real-time capabilities does Vy use and what does it store there?",
+    "relevant_note_ids": ["10-projects/unfinitas/vy/design/adr/ADR-6 Redis Real-Time Layer"]
+  },
+  {
+    "query": "How does Vy assemble LLM context and abstract model calls?",
+    "relevant_note_ids": ["10-projects/unfinitas/vy/design/adr/ADR-5 LLM Abstraction and Context Assembly"]
+  },
+  {
+    "query": "What is the architecture of the NuuOps mission copilot and what tech stack does it use?",
+    "relevant_note_ids": ["10-projects/tamk/nuusku/design/architecture"]
+  },
+  {
+    "query": "How does Proxmox GPU passthrough work using PCIe and IOMMU?",
+    "relevant_note_ids": ["30-knowledge/devops/proxmox-gpu-passthrough"]
+  },
+  {
+    "query": "What is the AWS shared responsibility model for cloud security?",
+    "relevant_note_ids": ["20-areas/tamk/5G00GA94-3004-aws-cloud-foundations/m04-security"]
+  },
+  {
+    "query": "How does AWS Elastic Load Balancing and Auto Scaling work?",
+    "relevant_note_ids": ["20-areas/tamk/5G00GA94-3004-aws-cloud-foundations/m10-autoscaling-monitoring"]
+  },
+  {
+    "query": "What AWS database services are available and how do relational and non-relational differ?",
+    "relevant_note_ids": ["20-areas/tamk/5G00GA94-3004-aws-cloud-foundations/m08-databases"]
+  },
+  {
+    "query": "What are the key characteristics of algorithms and how do they differ from programs?",
+    "relevant_note_ids": ["40-resources/courses/algorithms/lessons/introduction_of_algorithms"]
+  },
+  {
+    "query": "What are the computer generations in the history of computers?",
+    "relevant_note_ids": ["40-resources/courses/coa/computer_organization/lessons/2_history_of_computers"]
+  },
+  {
+    "query": "What are operating system concepts including processes and threads?",
+    "relevant_note_ids": ["40-resources/courses/os/chapter_1/concepts_of_os"]
+  },
+  {
+    "query": "What is the Mattock portfolio rebalancing strategy and how does it use exponential weighting?",
+    "relevant_note_ids": ["10-projects/cml/mattock-rebalancing/sessions/2026-04-10"]
+  },
+  {
+    "query": "What reward signals does Vy use to learn from user interactions?",
+    "relevant_note_ids": ["10-projects/unfinitas/vy/design/adr/ADR-3 Reward Signal Observable Definitions"]
+  },
+  {
+    "query": "What is the competitive landscape for personal AI agents and self-hosted assistants in Q1 2026?",
+    "relevant_note_ids": ["10-projects/unfinitas/vy/references/Competitive Landscape Q1 2026"]
+  },
+  {
+    "query": "What security findings came out of the CML multi-tenant architecture review?",
+    "relevant_note_ids": ["10-projects/cml/security/architecture-review"]
+  },
+  {
+    "query": "How does NuuOps integrate a camera via RTSP and what skill-as-schema design emerged from that session?",
+    "relevant_note_ids": ["10-projects/tamk/nuusku/sessions/2026-04-18"]
+  },
+  {
+    "query": "What is the overall system design and engineering overview of the Vy AI agent?",
+    "relevant_note_ids": ["10-projects/unfinitas/vy/design/System design"]
+  },
+  {
+    "query": "What authentication and authorization vulnerabilities were found in the YAS Spring Boot backend?",
+    "relevant_note_ids": ["10-projects/unfinitas/yas/design/security-review"]
+  },
+  {
+    "query": "What is the Embabel JVM framework for building LLM-powered agent applications?",
+    "relevant_note_ids": ["40-resources/papers/embabel-research"]
+  },
+  {
+    "query": "What AWS networking services include VPCs, subnets, and content delivery?",
+    "relevant_note_ids": ["20-areas/tamk/5G00GA94-3004-aws-cloud-foundations/m05-networking"]
+  },
+  {
+    "query": "What are the goals of the NuuOps production hardening plan for commercial deployment?",
+    "relevant_note_ids": ["10-projects/tamk/nuusku/plan/production-hardening"]
+  },
+  {
+    "query": "What is the unified completion handle design pattern for synchronous and asynchronous step lifecycles?",
+    "relevant_note_ids": ["30-knowledge/system-design/unified-completion-handle"]
+  },
+  {
+    "query": "What architecture pattern does the ARCL package in NuuOps implement?",
+    "relevant_note_ids": ["10-projects/tamk/nuusku/reports/arcl-architecture-review"]
+  },
+  {
+    "query": "What are the AWS Well-Architected Framework pillars for cloud architecture?",
+    "relevant_note_ids": ["20-areas/tamk/5G00GA94-3004-aws-cloud-foundations/m09-cloud-architecture"]
+  },
+  {
+    "query": "What AWS compute services are available including EC2 and serverless options?",
+    "relevant_note_ids": ["20-areas/tamk/5G00GA94-3004-aws-cloud-foundations/m06-compute"]
+  },
+  {
+    "query": "What is the Vy architecture specification including its one-liner and core design?",
+    "relevant_note_ids": ["10-projects/unfinitas/vy/design/Specs"]
+  }
+]
